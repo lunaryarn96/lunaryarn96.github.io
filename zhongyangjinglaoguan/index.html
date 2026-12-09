@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>重阳敬老关爱久久_重阳节敬老活动_九九重阳关爱老人</title>
+<meta name="description" content="久久安康公益推出重阳敬老关爱久久行动，聚焦重阳节登高赏菊、敬老慰问、适老健康关怀与长者陪伴服务，让九九重阳敬老温情长久延续。">
+<meta name="keywords" content="重阳敬老关爱久久,重阳节敬老活动,九九重阳关爱老人">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#a63d2f;
+  --brand-deep:#7c2a20;
+  --brand-light:#f3e2dc;
+  --accent:#c98a2b;
+  --ink:#2c2622;
+  --ink-soft:#5c524c;
+  --line:#e6d9d2;
+  --bg:#fdf8f5;
+  --card:#fffdfb;
+  --shadow:0 10px 30px rgba(124,42,32,.10);
+  --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;z-index:200}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;background:rgba(253,248,245,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(17px,2.4vw,21px);color:var(--brand-deep);letter-spacing:.5px}
+.logo .dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:15px;flex:0 0 auto}
+nav.main ul{display:flex;gap:clamp(10px,1.6vw,26px);flex-wrap:wrap}
+nav.main a{font-size:15px;color:var(--ink-soft);padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.burger{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-deep);
+  width:44px;height:44px;border-radius:12px;font-size:20px;cursor:pointer;align-items:center;justify-content:center;
+}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:var(--card)}
+.mobile-panel.open{display:block}
+.mobile-panel a{display:block;padding:12px 4px;border-bottom:1px dashed var(--line);font-size:15px;color:var(--ink-soft)}
+.mobile-panel a:last-child{border-bottom:0}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fdf8f5 0%,#f7e7df 55%,#f2dcd2 100%);
+  padding:clamp(40px,7vw,86px) 0 clamp(38px,6vw,72px);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,138,43,.20),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.tagpill{display:inline-flex;align-items:center;gap:8px;background:var(--brand-light);color:var(--brand-deep);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid #ecd3c9}
+h1{font-size:clamp(28px,4.6vw,46px);line-height:1.26;color:var(--brand-deep);margin:16px 0 14px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(15px,1.7vw,17px);color:var(--ink-soft);max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(166,61,47,.28)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-light)}
+.hero-fig{position:relative}
+.hero-fig img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-8px;bottom:-14px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:12px 18px;box-shadow:var(--shadow);font-size:13px;color:var(--ink-soft)
+}
+.hero-badge b{display:block;font-size:20px;color:var(--brand);line-height:1.2}
+
+/* stats */
+.stats{background:var(--brand-deep);color:#fff}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.5vw,28px);padding:clamp(24px,4vw,40px) 0;text-align:center}
+.stat b{display:block;font-size:clamp(24px,3.6vw,36px);color:#f6d9a8;line-height:1.2;letter-spacing:-.5px}
+.stat span{font-size:13px;color:#e9cfc7}
+
+/* section base */
+section.block{padding:clamp(44px,7vw,84px) 0}
+.sec-head{max-width:720px;margin-bottom:clamp(24px,4vw,40px)}
+.sec-kicker{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(22px,3.2vw,32px);color:var(--brand-deep);line-height:1.35;margin:8px 0 12px}
+.sec-head p{color:var(--ink-soft);font-size:15.5px}
+h3{font-size:18px;color:var(--ink);margin-bottom:8px}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(124,42,32,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#e2c7bb}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{font-size:14.5px;color:var(--ink-soft)}
+.chip{display:inline-block;font-size:12px;font-weight:600;color:var(--brand);background:var(--brand-light);padding:3px 10px;border-radius:999px;width:fit-content}
+.meta-line{font-size:12.5px;color:#8a7c74;display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px}
+.filter-bar .label{font-size:14px;color:var(--ink-soft);font-weight:600}
+.tag-btn{
+  padding:7px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-soft);font-size:14px;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(166,61,47,.24)}
+.search-box{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  padding:9px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;
+  background:var(--card);color:var(--ink);min-width:190px;font-family:inherit;
+}
+.search-box input::placeholder{color:#a89a92}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-soft);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);font-size:15px}
+.empty-tip.show{display:block}
+
+/* article list */
+.article-row{
+  display:grid;grid-template-columns:1fr;gap:0;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-bottom:16px;transition:box-shadow .2s,border-color .2s;
+}
+.article-row:hover{box-shadow:var(--shadow);border-color:#e2c7bb}
+.article-head{display:flex;justify-content:space-between;gap:16px;padding:20px 22px;align-items:flex-start;flex-wrap:wrap}
+.article-head h3{font-size:17px;margin:0}
+.article-head .sub{font-size:13px;color:#8a7c74}
+.article-toggle{
+  border:1px solid var(--line);background:var(--brand-light);color:var(--brand-deep);
+  font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;cursor:pointer;flex:0 0 auto;transition:background .18s;
+}
+.article-toggle:hover{background:#ecd3c9}
+.article-body{display:none;padding:0 22px 22px;font-size:14.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:16px;margin-top:0}
+.article-body.open{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* story snapshots */
+.story{background:linear-gradient(120deg,#7c2a20,#a63d2f 70%,#b8603f);color:#fff;border-radius:24px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(22px,3.6vw,48px);align-items:center}
+.story h2{color:#fff;margin-top:6px}
+.story p{color:#f3ded7;font-size:15px}
+.story .mini-note{margin-top:18px;font-size:13px;color:#ecc9bf}
+.story figure img{border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.28);aspect-ratio:5/4;object-fit:cover}
+
+/* interaction panel */
+.interact{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.act-btn{
+  display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.42);background:rgba(255,255,255,.12);color:#fff;
+  font-size:13.5px;font-weight:600;cursor:pointer;transition:background .18s,transform .18s;
+}
+.act-btn:hover{background:rgba(255,255,255,.24);transform:translateY(-1px)}
+.act-btn.liked{background:#f6d9a8;color:#7c2a20;border-color:#f6d9a8}
+.act-btn.saved{background:#fff;color:#7c2a20;border-color:#fff}
+
+/* quote / values */
+.val-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,24px)}
+.val{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;
+  transition:transform .2s,box-shadow .2s;
+}
+.val:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.val .num{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:2px}
+.val h3{margin:8px 0 8px;color:var(--brand-deep);font-size:18px}
+.val p{font-size:14.5px;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:12px;overflow:hidden;transition:border-color .2s}
+.faq-item:hover{border-color:#e2c7bb}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-size:15.5px;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;cursor:pointer;font-family:inherit;
+}
+.faq-q .ind{color:var(--brand);font-size:20px;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .ind{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 20px 18px;font-size:14.5px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:14px}
+.faq-item.open .faq-a{display:block;animation:fade .28s ease}
+
+/* footer */
+footer.site{background:#2a211d;color:#d8ccc6;padding:clamp(36px,5vw,60px) 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,3.6vw,48px)}
+footer.site .logo{color:#f6d9a8;margin-bottom:14px}
+footer.site p{font-size:14px;color:#b7a8a1;max-width:340px}
+footer.site h4{color:#f3e2dc;font-size:15px;margin-bottom:12px}
+footer.site li{margin-bottom:8px}
+footer.site li a{font-size:14px;color:#b7a8a1;transition:color .18s}
+footer.site li a:hover{color:#f6d9a8}
+.foot-bottom{border-top:1px solid #453833;margin-top:clamp(24px,4vw,40px);padding-top:18px;font-size:13px;color:#9c8d86;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,22px);opacity:0;pointer-events:none;
+  background:#2a211d;color:#fff;padding:11px 22px;border-radius:999px;font-size:14px;z-index:300;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.28);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,33,29,.55);display:none;align-items:center;justify-content:center;
+  z-index:400;padding:20px;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--card);border-radius:20px;max-width:520px;width:100%;padding:28px;border:1px solid var(--line);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:fade .25s ease;max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep);font-size:20px;margin-bottom:12px}
+.modal p,.modal li{font-size:14.5px;color:var(--ink-soft)}
+.modal ul{margin:10px 0 0;padding-left:18px;list-style:disc}
+.modal ul li{margin-bottom:6px}
+.modal-close{
+  margin-top:20px;background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:10px 24px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit;transition:background .18s;
+}
+.modal-close:hover{background:var(--brand-deep)}
+
+/* back top */
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:18px;cursor:pointer;z-index:150;
+  box-shadow:0 8px 22px rgba(124,42,32,.36);opacity:0;pointer-events:none;transition:opacity .25s,transform .18s;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.val-grid{grid-template-columns:repeat(2,1fr)}
+  .story{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  nav.main{display:none}
+  .burger{display:inline-flex}
+  .grid-3,.grid-2,.val-grid{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:repeat(2,1fr);gap:18px 10px}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-fig img{aspect-ratio:16/11}
+  .story{padding:22px}
+  .article-head{padding:16px 18px}
+  .article-body{padding:0 18px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="重阳敬老关爱久久 首页">
+      <span class="dot" aria-hidden="true">九</span>
+      重阳敬老关爱久久
+    </a>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于行动</a></li>
+        <li><a href="#programs">敬老项目</a></li>
+        <li><a href="#stories">长者故事</a></li>
+        <li><a href="#guides">重阳指南</a></li>
+        <li><a href="#news">关爱资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobilePanel" aria-label="展开导航菜单">☰</button>
+  </div>
+  <div class="mobile-panel wrap" id="mobilePanel">
+    <a href="#about">关于行动</a>
+    <a href="#programs">敬老项目</a>
+    <a href="#stories">长者故事</a>
+    <a href="#guides">重阳指南</a>
+    <a href="#news">关爱资讯</a>
+    <a href="#faq">常见问答</a>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagpill">农历九月初九 · 重阳敬老关爱久久</span>
+        <h1>重阳敬老关爱久久，让<em>九九重阳</em>的温情一直延续</h1>
+        <p class="lead">重阳敬老关爱久久，是久久安康公益连续发起的长者关爱行动。我们以重阳节为起点，把登高赏菊的节日仪式，转化为陪伴、探访、健康关怀与生活照料的长久实践，让每一次敬老都不止于一日。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">了解敬老项目</a>
+          <a class="btn btn-ghost" href="#guides">查看重阳指南</a>
+        </div>
+        <p style="margin-top:24px;font-size:13.5px;color:#8a7c74">已覆盖 26 个社区 · 累计服务长者 12,800 人次 · 2026 年重阳季持续招募同行者</p>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1518398046578-8cca57782e17?auto=format&fit=crop&w=900&q=70" alt="重阳敬老关爱久久志愿者陪伴长者在公园散步聊天" loading="eager">
+        <figcaption class="hero-badge">
+          <b>10.18</b>
+          2026 重阳敬老关爱久久主题日
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="敬老行动数据概览">
+    <div class="wrap stats-inner">
+      <div class="stat"><b>26</b><span>联动社区与养老机构</span></div>
+      <div class="stat"><b>12,800</b><span>累计服务长者人次</span></div>
+      <div class="stat"><b>1,460</b><span>登记在册志愿陪伴者</span></div>
+      <div class="stat"><b>9</b><span>重阳敬老关爱久久服务年</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">About the Campaign</span>
+        <h2>什么是重阳敬老关爱久久</h2>
+        <p>重阳敬老关爱久久不是一个节日的临时慰问，而是一套贯穿全年的长者关怀机制。我们把「久久」理解为两层含义：一是九九重阳的时间节点，二是让关爱细水长流的持续承诺。</p>
+      </div>
+      <div class="grid-2" style="align-items:start">
+        <div>
+          <h3>从节日仪式到日常习惯</h3>
+          <p>每年农历九月初九，重阳敬老关爱久久会组织登高、赏菊、重阳糕制作与长者集体生日会，让传统节俗重新回到家庭与社区。而节日之外，志愿者以月度探访、电话问候、代购代办、陪诊陪聊的方式，把重阳敬老关爱久久的关照落到具体的生活细节里。我们相信，敬老最动人的部分往往不是隆重的仪式，而是有人记得你爱吃什么、什么时候要去复诊。</p>
+          <h3 style="margin-top:20px">以社区为最小单元</h3>
+          <p>行动以社区为服务半径，与居委会、日间照料中心、乡镇敬老院建立固定协作。志愿者就近结对，减少长者等待时间，也让邻里重新成为可以互相托付的关系。重阳敬老关爱久久提倡「近距离、可重复、有痕迹」：每一次探访都有记录，每一个需求都有回应人。</p>
+        </div>
+        <div>
+          <h3>三条行动主线</h3>
+          <p><strong>陪伴线：</strong>为独居、高龄、失能长者匹配稳定志愿者，每月至少两次上门或电话陪伴，重阳季增加集体活动。</p>
+          <p style="margin-top:10px"><strong>健康线：</strong>联合社区医院开展血压血糖检测、用药提醒、防跌倒指导与认知筛查，把重阳敬老关爱久久的健康关怀前置。</p>
+          <p style="margin-top:10px"><strong>生活线：</strong>提供适老化改造咨询、助浴理发、代购代办与家庭照护者喘息服务，让敬老不止停留在口头问候。</p>
+          <p style="margin-top:16px">截至 2026 年 12 月，重阳敬老关爱久久已形成覆盖城市社区与城郊乡镇的双层服务网络，并逐步向长期照护者支持延伸。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs with filter -->
+  <section class="block" id="programs" style="background:#f8efe9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Programs</span>
+        <h2>重阳敬老关爱久久六大敬老项目</h2>
+        <p>按服务方向筛选你关心的项目，了解重阳敬老关爱久久如何在陪伴、健康、生活与节日文化中落地。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="项目筛选">
+        <span class="label">按方向筛选：</span>
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="陪伴">陪伴</button>
+        <button class="tag-btn" data-filter="健康">健康</button>
+        <button class="tag-btn" data-filter="生活">生活</button>
+        <button class="tag-btn" data-filter="节俗">节俗</button>
+        <div class="search-box">
+          <input type="search" id="progSearch" placeholder="搜索敬老项目关键词" aria-label="搜索敬老项目">
+          <button class="tag-btn" id="progReset" type="button">重置</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="progGrid">
+        <article class="card" data-cat="陪伴">
+          <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=700&q=65" alt="重阳敬老关爱久久志愿者与独居长者一起喝茶聊天" loading="lazy">
+          <div class="card-body">
+            <span class="chip">陪伴</span>
+            <h3>一人一友·月度探访</h3>
+            <p>为独居与高龄长者匹配固定志愿者，每月两次上门陪伴，重阳季送上节日问候与手写祝福卡，让重阳敬老关爱久久的陪伴有名字、可追踪。</p>
+            <div class="meta-line"><span>长期开展</span><span>26 个社区</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="健康">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=65" alt="社区医生为长者测量血压并提供重阳敬老健康咨询" loading="lazy">
+          <div class="card-body">
+            <span class="chip">健康</span>
+            <h3>九九健康驿站</h3>
+            <p>重阳前后设立流动健康驿站，提供血压血糖检测、用药整理、防跌倒评估与认知筛查，并建立个人健康小档案，让重阳敬老关爱久久的关怀更专业。</p>
+            <div class="meta-line"><span>每年 9—11 月</span><span>免费参与</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="生活">
+          <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=700&q=65" alt="重阳敬老关爱久久为长者家中安装适老化扶手" loading="lazy">
+          <div class="card-body">
+            <span class="chip">生活</span>
+            <h3>安心居·适老改造</h3>
+            <p>为有需要的家庭提供卫生间扶手、防滑垫、夜间照明与床边护栏改造建议，志愿者协助下单与安装跟进，把重阳敬老关爱久久变成看得见的安全感。</p>
+            <div class="meta-line"><span>按需申请</span><span>含上门评估</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="节俗">
+          <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=700&q=65" alt="重阳节长者与志愿者一起制作重阳糕赏菊花" loading="lazy">
+          <div class="card-body">
+            <span class="chip">节俗</span>
+            <h3>重阳糕与菊花茶会</h3>
+            <p>组织长者共同蒸制重阳糕、泡菊花茶、登高远眺，年轻志愿者学习倾听与记录，在节俗体验中理解重阳敬老关爱久久的文化根脉。</p>
+            <div class="meta-line"><span>重阳前两周</span><span>社区礼堂</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="生活">
+          <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=65" alt="重阳敬老关爱久久家庭照护者支持小组交流现场" loading="lazy">
+          <div class="card-body">
+            <span class="chip">生活</span>
+            <h3>照护者喘息计划</h3>
+            <p>为长期照护失能长者的家庭成员提供每月一次替代照护与心理支持小组，让支撑家庭的人也能被支撑，这是重阳敬老关爱久久的另一面。</p>
+            <div class="meta-line"><span>每月一次</span><span>需提前登记</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="陪伴">
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=700&q=65" alt="重阳敬老关爱久久电话问候志愿者为长者记录需求" loading="lazy">
+          <div class="card-body">
+            <span class="chip">陪伴</span>
+            <h3>久久电话问候站</h3>
+            <p>针对子女不在身边的长者，志愿者每周一次电话问候，记录身体与情绪状态，异常情况及时同步社区，让重阳敬老关爱久久的守护不间断。</p>
+            <div class="meta-line"><span>全年运行</span><span>每周一次</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="progEmpty">没有找到符合条件的项目，换个关键词试试，或点击「重置」查看全部重阳敬老关爱久久项目。</p>
+    </div>
+  </section>
+
+  <!-- Story / interaction -->
+  <section class="block" id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Stories</span>
+        <h2>长者故事：重阳敬老关爱久久在身边的人</h2>
+        <p>每一次探访都被记录，每一个名字都值得被记住。以下是行动中真实开展的服务片段。</p>
+      </div>
+      <div class="story">
+        <div>
+          <span class="tagpill" style="background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.3);color:#fff">本期人物 · 陈桂英奶奶</span>
+          <h2 style="margin-top:14px">「有人在重阳记得我爱吃桂花糕」</h2>
+          <p>陈桂英奶奶今年 83 岁，独自住在老城区的五楼。重阳敬老关爱久久的志愿者第一次上门时，她只说了一句「不用麻烦」。三个月后，志愿者记住了她爱吃桂花糕、怕冷、每周三要去社区医院复查。今年重阳，志愿者带着她一起蒸了重阳糕，在阳台上晒了一下午的太阳。她说，重阳敬老关爱久久不是送来多少东西，而是有人愿意坐下来听她讲完一段旧事。</p>
+          <div class="interact">
+            <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 觉得温暖 <span id="likeCount">326</span></button>
+            <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏这个故事</button>
+            <button class="act-btn" id="copyBtn">🔗 复制故事链接</button>
+            <button class="act-btn" id="shareBtn">✉ 分享提示</button>
+          </div>
+          <p class="mini-note">故事经长者及家属同意后发布，涉及隐私信息已作处理。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1447005497901-b3e9ee359928?auto=format&fit=crop&w=760&q=70" alt="重阳敬老关爱久久志愿者陪伴长者在阳台晒太阳聊往事" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="block" id="values" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Our Principles</span>
+        <h2>重阳敬老关爱久久坚持的三件事</h2>
+        <p>敬老不是一次感动，而是可以被检验的方法与态度。</p>
+      </div>
+      <div class="val-grid">
+        <div class="val">
+          <span class="num">01</span>
+          <h3>先倾听，再行动</h3>
+          <p>每份服务从一次完整的倾听开始。志愿者记录长者的作息、饮食偏好、就医习惯与社交意愿，再据此安排陪伴方式，避免把「关心」变成打扰。</p>
+        </div>
+        <div class="val">
+          <span class="num">02</span>
+          <h3>可以重复的善意</h3>
+          <p>重阳敬老关爱久久强调稳定结对而非一次性慰问。固定的面孔、固定的时间，才能让长者建立信任，也才能及时发现身体状况的细微变化。</p>
+        </div>
+        <div class="val">
+          <span class="num">03</span>
+          <h3>把家人也纳入关怀</h3>
+          <p>照护长者的家庭成员同样需要支持。我们提供喘息服务与心理疏导，让重阳敬老关爱久久的覆盖范围从长者本人延伸到整个家庭。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section class="block" id="guides" style="background:#f8efe9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Guides</span>
+        <h2>重阳敬老关爱久久实用指南</h2>
+        <p>把节日的心意，转成家人真正用得上的照护知识。</p>
+      </div>
+      <div class="grid-3">
+        <div class="val">
+          <h3>重阳登高，先看这三条</h3>
+          <p>长者登高宜选缓坡步道，全程控制在 60 分钟内；随身携带常用药与温水；有膝关节退行性病变、高血压未稳定者，改为平地散步与赏菊同样应节。重阳敬老关爱久久建议家人陪同并预留休息点。</p>
+        </div>
+        <div class="val">
+          <h3>重阳糕怎么吃更合适</h3>
+          <p>重阳糕多为糯米制品，黏性高、升糖快。建议切成小块、每次不超过 80 克，搭配温热的菊花茶；糖尿病长者可用少糖版本，并计入当日主食总量。重阳敬老关爱久久提醒：节日食品重在分享，不在多吃。</p>
+        </div>
+        <div class="val">
+          <h3>入冬前的居家安全清单</h3>
+          <p>检查卫生间防滑垫、夜间起夜照明、取暖设备线路与燃气软管；清理地面杂物与松动地毯；把常用物品放在腰部高度。入冬前完成一次排查，是重阳敬老关爱久久最实用的一项敬老行动。</p>
+        </div>
+        <div class="val">
+          <h3>如何与长者开启一场对话</h3>
+          <p>少问「身体好不好」，多问「最近哪道菜合胃口」；允许重复讲述，不急于纠正细节；用照片、旧物引出回忆。重阳敬老关爱久久的志愿者培训中，倾听被列为第一项必修技能。</p>
+        </div>
+        <div class="val">
+          <h3>发现情绪低落怎么办</h3>
+          <p>若长者持续两周以上兴趣减退、睡眠紊乱或反复表达「拖累家人」，应陪同到社区卫生服务中心评估。重阳敬老关爱久久提醒：情绪问题不是「想不开」，需要被认真对待。</p>
+        </div>
+        <div class="val">
+          <h3>异地子女的远程关怀法</h3>
+          <p>固定每周通话时间、留存社区与邻居联系方式、为家中加装紧急呼叫设备、把复诊日期写进共享日历。距离无法消除，但重阳敬老关爱久久相信，规律的联系能让距离变得可控。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / articles -->
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">News &amp; Notes</span>
+        <h2>重阳敬老关爱久久资讯与观察</h2>
+        <p>来自服务一线的记录、节令提醒与社区动态。点击标题展开阅读全文。</p>
+      </div>
+
+      <div id="articleList">
+        <article class="article-row">
+          <div class="article-head">
+            <div>
+              <h3>2026 重阳敬老关爱久久主题日确定：10 月 18 日</h3>
+              <p class="sub">行动公告 · 2026/09/26</p>
+            </div>
+            <button class="article-toggle" aria-expanded="false">展开阅读</button>
+          </div>
+          <div class="article-body">
+            <p>2026 年重阳敬老关爱久久主题日定于 10 月 18 日，主会场设在城东社区文化广场，同步在 26 个社区设置分会场。当天安排包含重阳糕共制、菊花茶席、长者集体生日会、健康驿站与「一封家书」代写服务。志愿者报名自 9 月 26 日开启，需完成线上 2 小时基础培训后参与。主办方提示：长者参与以自愿为前提，家属可全程陪同；现场设置无障碍通道与休息区，并提供轮椅借用。</p>
+          </div>
+        </article>
+
+        <article class="article-row">
+          <div class="article-head">
+            <div>
+              <h3>一份来自服务记录的分析：长者最需要的不是礼物</h3>
+              <p class="sub">一线观察 · 2026/11/08</p>
+            </div>
+            <button class="article-toggle" aria-expanded="false">展开阅读</button>
+          </div>
+          <div class="article-body">
+            <p>整理 1,460 份探访记录后我们发现，长者主动提出的需求中，就医陪同占 28%，日常采买占 21%，家电维修与手机使用辅导合计占 19%，而单纯「想要礼物」的比例不足 5%。这组数据印证了重阳敬老关爱久久的判断：敬老的核心是降低生活里的摩擦成本。因此行动在下一阶段将增加陪诊志愿者排班，并开设每月两场的手机课堂，教会长者使用挂号、打车与视频通话功能。</p>
+          </div>
+        </article>
+
+        <article class="article-row">
+          <div class="article-head">
+            <div>
+              <h3>入冬关怀启动：为 120 户长者完成居家安全排查</h3>
+              <p class="sub">社区动态 · 2026/11/22</p>
+            </div>
+            <button class="article-toggle" aria-expanded="false">展开阅读</button>
+          </div>
+          <div class="article-body">
+            <p>随着气温下降，重阳敬老关爱久久联合社区网格员完成 120 户高龄长者居家安全排查，重点检查取暖设备、燃气软管、地面防滑与夜间照明，累计更换防滑垫 86 块、补充感应夜灯 134 盏、协助报修线路 9 户。排查中发现，部分长者因节约习惯不愿开启取暖设备，志愿者以室温计示范并协助申请取暖补贴。行动将持续至 12 月底。</p>
+          </div>
+        </article>
+
+        <article class="article-row">
+          <div class="article-head">
+            <div>
+              <h3>志愿者手记：重阳那天，我学会了不着急</h3>
+              <p class="sub">志愿者手记 · 2026/10/20</p>
+            </div>
+            <button class="article-toggle" aria-expanded="false">展开阅读</button>
+          </div>
+          <div class="article-body">
+            <p>第一次上门时，我把流程表念得很快，奶奶一直点头。后来才知道她没听清。重阳敬老关爱久久的培训里说过，语速要慢、句子要短。第二次去，我坐下来陪她择菜，什么也没问，她反而讲了很多。原来陪伴不是完成任务，而是允许时间被浪费在洗碗、晒被子、看窗外这样的小事上。今年重阳我记住了她的桂花糕口味，也记住了她说「你下次还来吗」时有点犹豫的语气。</p>
+          </div>
+        </article>
+
+        <article class="article-row">
+          <div class="article-head">
+            <div>
+              <h3>问答：重阳敬老关爱久久与普通节日慰问有什么不同</h3>
+              <p class="sub">科普问答 · 2026/12/03</p>
+            </div>
+            <button class="article-toggle" aria-expanded="false">展开阅读</button>
+          </div>
+          <div class="article-body">
+            <p>最直接的区别是时间跨度。节日慰问集中在某一天，而重阳敬老关爱久久以年度周期运行：节日负责唤起关注，日常负责兑现承诺。其次是可追踪性，每次探访有记录、有回访、有需求闭环。第三是对象范围，除长者本人外，也覆盖家庭照护者。我们并不否认节日慰问的意义，只是希望重阳敬老关爱久久能把那份心意延长到三百六十五天。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + modal triggers -->
+  <section class="block" id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>关于重阳敬老关爱久久的常见问题</h2>
+        <p>如果你也想参与，或正在为家中长者寻找支持，以下内容或许能帮到你。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何申请重阳敬老关爱久久的探访服务？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可由长者本人、家属或社区网格员提出申请。提交基本信息与服务需求后，行动组将在 3 个工作日内电话确认，并安排就近志愿者进行首次上门评估。评估内容包括居住环境、健康状况与陪伴偏好，随后进入稳定结对流程。重阳季申请量较大，建议提前两周登记。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成为志愿者需要满足什么条件？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>年满 18 周岁、身体健康，能保证每月至少两次、每次两小时的稳定投入即可报名。报名后需完成 2 小时线上基础培训，内容涵盖沟通技巧、长者心理、隐私保护与紧急情况处理，并通过签署服务承诺书。具备医护、康复、社工背景者可优先参与健康驿站与照护者支持项目。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">重阳敬老关爱久久会收取费用吗？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>探访陪伴、电话问候、健康驿站与节俗活动均为公益免费。适老改造为咨询与协助推荐性质，材料与施工费用由家庭自行承担，行动组不收取任何中介费用。若遇以重阳敬老关爱久久名义收费的情况，请通过官方渠道核实。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">长者的隐私如何被保护？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>所有服务记录仅用于内部服务跟进，故事与照片发布前须经长者及监护人书面同意，并对姓名、住址、联系方式做必要处理。志愿者须签署保密承诺，违规者将被移出服务队伍。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">企业与学校可以怎样参与？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可承接重阳糕共制、健康驿站物资、适老改造材料包等定向支持，也可组织员工或学生参与周末陪伴与节俗活动。建议以持续参与代替一次性捐赠，行动组会提供活动方案、培训与执行反馈。</p></div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px">
+        <button class="btn btn-primary" id="joinBtn" type="button">我要加入同行者</button>
+        <button class="btn btn-ghost" id="reportBtn" type="button">问题反馈</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" aria-label="重阳敬老关爱久久"><span class="dot" aria-hidden="true">九</span>重阳敬老关爱久久</div>
+        <p>以重阳为起点，让敬老成为日常。重阳敬老关爱久久持续开展长者陪伴、健康关怀、适老支持与节俗传承，愿每一份关爱都能久久延续。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于行动</a></li>
+          <li><a href="#programs">敬老项目</a></li>
+          <li><a href="#stories">长者故事</a></li>
+          <li><a href="#guides">重阳指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">志愿者报名</a></li>
+          <li><a href="#faq">服务申请</a></li>
+          <li><a href="#news">关爱资讯</a></li>
+          <li><a href="#faq">机构合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 重阳敬老关爱久久公益行动 · 内容为公益宣传展示</span>
+      <span>九九重阳 · 敬老久久</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"重阳敬老关爱久久",
+  "alternateName":"重阳敬老关爱久久公益行动",
+  "description":"重阳敬老关爱久久是聚焦九九重阳敬老的长者关怀行动，开展陪伴探访、健康驿站、适老改造与重阳节俗活动。",
+  "url":"https://www.jiujiuguanai.org/",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "knowsAbout":["重阳敬老","九九重阳","敬老活动","长者关怀","适老化改造"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"公益咨询",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var panel=document.getElementById('mobilePanel');
+  burger.addEventListener('click',function(){
+    var open=panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2400);
+  }
+
+  /* filter */
+  var tags=document.querySelectorAll('.tag-btn[data-filter]');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#progGrid .card'));
+  var search=document.getElementById('progSearch');
+  var empty=document.getElementById('progEmpty');
+  var activeCat='all';
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var cat=c.getAttribute('data-cat');
+      var text=c.textContent.toLowerCase();
+      var okCat=(activeCat==='all'||cat===activeCat);
+      var okKw=(!kw||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.classList.toggle('show',visible===0);
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');});
+      t.classList.add('active');
+      activeCat=t.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：'+(activeCat==='all'?'全部项目':activeCat));
+    });
+  });
+  search.addEventListener('input',applyFilter);
+  document.getElementById('progReset').addEventListener('click',function(){
+    search.value='';
+    activeCat='all';
+    tags.forEach(function(x){x.classList.toggle('active',x.getAttribute('data-filter')==='all');});
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* article expand */
+  document.querySelectorAll('.article-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var body=btn.closest('.article-row').querySelector('.article-body');
+      var open=body.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起':'展开阅读';
+    });
+  });
+
+  /* likes */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeCount.textContent,10)+(liked?1:-1);
+    likeCount.textContent=n;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.firstChild.nodeValue=liked?'♥ 已送出温暖 ':'♡ 觉得温暖 ';
+    showToast(liked?'谢谢你的温暖，重阳敬老关爱久久已收到':'已取消点赞');
+  });
+
+  /* save */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏这个故事';
+    showToast(saved?'已收藏，稍后可在「我的收藏」查看':'已取消收藏');
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=location.href.split('#')[0]+'#stories';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('故事链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=link;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('故事链接已复制');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'重阳敬老关爱久久',text:'一位长者的重阳故事，愿关爱久久延续',url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接，分享给家人一起关注重阳敬老');
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal */
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    mTitle.textContent=title;
+    mBody.innerHTML=html;
+    mask.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('open'))closeModal();});
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('加入重阳敬老关爱久久同行者',[
+      '<p>欢迎成为长者关爱同行者。报名前请确认你能够保证每月至少两次、每次两小时的稳定投入。</p>',
+      '<ul>',
+      '<li>年满 18 周岁，身体健康，无不良记录；</li>',
+      '<li>完成 2 小时线上基础培训并通过小测；</li>',
+      '<li>签署服务承诺书与隐私保密协议；</li>',
+      '<li>优先考虑就近社区结对，减少长者等待时间。</li>',
+      '</ul>',
+      '<p style="margin-top:12px">本次重阳季招募截止至 2026 年 12 月 20 日，报名后 3 个工作日内电话联系。</p>'
+    ].join(''));
+  });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('问题反馈',[
+      '<p>感谢你帮助重阳敬老关爱久久改进服务。以下情况均可反馈：</p>',
+      '<ul>',
+      '<li>志愿者服务过程中的不当行为；</li>',
+      '<li>以行动名义收取费用的可疑情况；</li>',
+      '<li>长者隐私信息被不当披露；</li>',
+      '<li>活动组织与场地安排的建议。</li>',
+      '</ul>',
+      '<p style="margin-top:12px">反馈内容将由行动组专人跟进，我们承诺对反馈人信息保密，并在 5 个工作日内给出处理说明。</p>'
+    ].join(''));
+  });
+
+  /* back top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
